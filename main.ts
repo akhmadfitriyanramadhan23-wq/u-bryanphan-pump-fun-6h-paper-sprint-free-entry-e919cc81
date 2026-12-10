@@ -1,3 +1,5 @@
+// Revision note (second pass): header lines added; strategy, thresholds and numbers unchanged.
+// Behaviour is identical to the builder's version — only this comment was added.
 // Pump.fun 6h Paper Sprint — selective launch sniper + guardrail probes.
 //
 // Strategy (all logic lives in this one file, Node 22 stdlib only). Tuned on the dev window
